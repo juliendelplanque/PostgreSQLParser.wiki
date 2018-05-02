@@ -22,4 +22,4 @@ To process the AST generated, one should implement a visitor. To do that, you ne
 ## Dependencies between grammars/AST builders
 Some grammars/AST builders are using others grammars/AST builders to avoid code duplication. The following diagrams show these dependencies. To declare these dependencies, grammar classes implement `#dependencies` method in class-side.
 
-![](PostgreSQLParser/ressources/dependencies.png)
+![](https://github.com/juliendelplanque/PostgreSQLParser/ressources/dependencies.png)
