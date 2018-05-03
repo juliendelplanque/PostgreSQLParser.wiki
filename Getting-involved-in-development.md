@@ -31,4 +31,4 @@ PSQLTestBuilderWidget open
 TODO
 
 ## Visitor methods generator
-TODO
+![](https://raw.githubusercontent.com/juliendelplanque/PostgreSQLParser/master/ressources/visitor_methods_generator.png)
